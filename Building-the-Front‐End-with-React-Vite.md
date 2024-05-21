@@ -11,7 +11,7 @@ The project follows a common React application structure, with the following key
 `main.jsx`: This file might be used for initial setup or configuration (although not shown in the provided code).
 `App.jsx`: The main application entry point.
 
-## App.jsx Breakdown
+## App.jsx
 
 **JSX Structure:** The code leverages JSX syntax to define the application's UI structure:
 - `NavBar` component handles navigation, theme switching, and toggling the configuration page display.
@@ -27,5 +27,7 @@ The project follows a common React application structure, with the following key
 - `config (object)`: Holds configuration details like username, connection information, default and chosen materials/speeds, and local/remote directory paths.
 
 **Theme Toggle Function:** The toggleTheme function is responsible for switching between light and dark themes based on the current state.
+
+### See Pages and `Components` in this wiki for detailed documentation. 
 
 
