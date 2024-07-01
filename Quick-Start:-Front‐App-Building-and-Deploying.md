@@ -17,5 +17,10 @@ vibronav_acqusition/front_app/
 
 ```
 
+## Deploying Front-App
 
-
+To build and deploy the front-end application go to the `front_app` directory and run 
+``` bash
+pnpm build
+```
+The `dist` directory should contain newly created files (the previous deployment files will be overwritten). 
