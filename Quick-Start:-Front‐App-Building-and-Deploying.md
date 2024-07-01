@@ -25,11 +25,12 @@ pnpm install
 pnpm start
 ```
 👉 The front end application will return an error if the flask backend is not running. 
+
 👉 Running the backend not as a deployed python package requires imports without known parent package. In `webserver.py` and `comm.py` remove the dot (.) character from before the imports example:
 ```
 from .comm import sth
 ```
-Remplace with
+Replace with
 ```
 from comm import sth
 ```
