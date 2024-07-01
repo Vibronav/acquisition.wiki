@@ -17,6 +17,25 @@ vibronav_acqusition/front_app/
 
 ```
 
+## Running the app
+
+To run just the front-end application go to the `front_app` directory and run 
+``` bash
+pnpm install
+pnpm start
+```
+👉 The front end application will return an error if the flask backend is not running. 
+👉 Running the backend not as a deployed python package requires imports without known parent package. In `webserver.py` and `comm.py` remove the dot (.) character from before the imports example:
+```
+from .comm import sth
+```
+Remplace with
+```
+from comm import sth
+```
+👉 To start the backend server in a separate terminal run `python webserver.py`.
+
+
 ## Deploying Front-App
 
 To build and deploy the front-end application go to the `front_app` directory and run 
