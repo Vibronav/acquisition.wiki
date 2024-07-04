@@ -20,7 +20,7 @@ Firstly if component is fetching data it is a good practcie to Suspend him and s
 if you want a full secure website you should also use a ErrorBoundary Component. Thanks to that if the fetch would fail the page will show ErrorComponent specified in ErrorBoundary. 
 Full example below.
 
-``jsx
+``bash
 <HashRouter>
   <Routes>
     <Route
