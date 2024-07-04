@@ -1,8 +1,9 @@
 # About
-Acquisition app supports multiple languages. To bea able to do that we used React-intl https://formatjs.io/docs/getting-started/installation/. To simplify to add new language all you need to do is in 2 steps
+Acquisition app supports multiple languages. To be able to do that we used React-intl https://formatjs.io/docs/getting-started/installation/. To simplify to add new language all you need to do is 2 steps
 
 ## Step 1 Add json
-Intl can read a language from json data. We provide so called dictionary where we specified the id for text we want to dispaly on our app. Jsons are located in Frontend app below tree to finde them. Beware if you do not specifed all values for ids it will show id string value in the frontend app.
+Intl can read a language from json data. We provide so called dictionary where we specified the id for text we want to dispaly on our app. Jsons are located in Frontend app (below tree where to finde them). 
+Beware if you do not specifed all values for ids that are used in app it will show string value of the id in this place.
 ```bash
 vibronav_acqusition/front_app/
 ├─——— src/
