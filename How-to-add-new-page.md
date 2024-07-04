@@ -8,7 +8,9 @@ In HashRouter in Routes Component add new Route commponent and specify path from
 ``
 path={routes.YourPage}
 ``
+<br/>
 After that you can specify what Component will be shown after loading this url. 
+<br/>
 ``
 element={<YourComponent/>}
 ``
