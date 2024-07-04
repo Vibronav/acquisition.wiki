@@ -3,10 +3,14 @@ Acquisition app supports hash routing to switch beetwen the pages. We are able t
 
 # How to add new page to router?
 To add new page we need to define the url to page in file vnav_acquisition/front_app/src/paths.ts. After doing so you can add a new page. 
-In HashRouter in Routes Component add new Route commponent and specify path from paths file 
-``path={routes.YourPage}``
+In HashRouter in Routes Component add new Route commponent and specify path from paths file
+``
+path={routes.YourPage}
+``
 After that you can specify what Component will be shown after loading this url. 
-``element={<YourComponent/>}``
+``
+element={<YourComponent/>}
+``
 
 ## Good to Know
 Firstly if component is fetching data it is a good practcie to Suspend him and show loader. You can do it by adding Suspense Component. Secondly 
